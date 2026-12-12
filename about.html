@@ -1,65 +1,99 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>About — Kov</title>
-  <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="/style.css" />
-</head>
-<body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About | Kov</title>
+    <link rel="icon" type="image/png" href="/assets/images/favicon.png" />
+    <link rel="stylesheet" href="/style.css" />
+    <script src="https://code.iconify.design/iconify-icon/2.1.0/iconify-icon.min.js"></script>
+    <script src="/scroll-fade.js" defer></script>
+    <script type="speculationrules">
+      {
+        "prerender": [
+          {
+            "where": { "href_matches": "/*" },
+            "eagerness": "moderate"
+          }
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div class="website-container fill">
+      <header>
+        <h1><a href="index.html">Awruff, I'm Kov!</a></h1>
+        <nav class="menu">
+          <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="gear.html">Gear</a></li>
+            <li><a href="furry.html">Furry</a></li>
+            <li><a href="Blog.html">Blog</a></li>
+          </ul>
+        </nav>
+      </header>
 
-  <main class="stage">
+      <main>
+        <p>
+          I'm a white dog-cat <a href="furry.html">furry</a> who likes spending
+          time dabbling in creative projects :3
+        </p>
+        <p>
+          After receiving my Practical Engineer of Communication Design diploma
+          in Sep' 2026, I lost my passion for design, so I eventually found
+          myself working in aviation! ✈️
+        </p>
+        <p>
+          I get very passionate about my interests, usually spending hours at a
+          time reading about and researching them. I'm generally a very busy
+          person!
+        </p>
+        <p>
+          I'm not great at maintaining friendships. Don't take it personally! ♡
+        </p>
 
-    <!-- Page title — links back to home -->
-    <a href="/index.html" class="page-title-link">
-      <p class="page-title">About</p>
-    </a>
+        <h2>Hobbies &amp; Interests</h2>
 
-    <!-- Vertical nav -->
-    <nav>
-      <ul class="side-nav">
-        <li><span class="active">About</span></li>
-        <li><a href="/gear.html">Gear</a></li>
-        <li><a href="/projects.html">Projects</a></li>
-        <li><a href="/current.html">Current</a></li>
-        <li><a href="/blog.html">Blog</a></li>
+        <ul class="interests">
+          <li><iconify-icon icon="lucide:palette"></iconify-icon> Art</li>
+          <li><iconify-icon icon="lucide:music"></iconify-icon> Music</li>
+          <li><iconify-icon icon="lucide:gamepad-2"></iconify-icon> Gaming</li>
+
+          <li><iconify-icon icon="lucide:code"></iconify-icon> Coding</li>
+          <li><iconify-icon icon="lucide:book-open"></iconify-icon> Reading</li>
+          <li>
+            <iconify-icon icon="lucide:spray-can"></iconify-icon> Graffiti
+          </li>
+
+          <li>
+            <iconify-icon icon="lucide-lab:igloo"></iconify-icon> Club Penguin
+          </li>
+          <li>
+            <iconify-icon icon="lucide-lab:snowman"></iconify-icon> Antarctica
+          </li>
+          <li>
+            <iconify-icon icon="lucide:shrimp"></iconify-icon> Shrimp Keeping
+          </li>
+
+          <li>
+            <iconify-icon icon="lucide:network"></iconify-icon> Self-Hosting
+          </li>
+          <li>
+            <iconify-icon icon="lucide:castle"></iconify-icon> Medieval Fantasy
+          </li>
+          <li><iconify-icon icon="lucide:link"></iconify-icon> Chainmail</li>
+        </ul>
+      </main>
+
+      <hr class="footer" />
+      <ul class="links">
+        <li><a href="https://x.com/koviyk">Twitter</a></li>
+        <li><a href="https://github.com/koviyk">Github</a></li>
+        <li><a href="https://steamcommunity.com/id/koviyk/">Steam</a></li>
+        <li>
+          <a href="https://www.furaffinity.net/user/kovuah">FurAffinity</a>
+        </li>
       </ul>
-    </nav>
-
-    <!-- Content -->
-    <div class="about-text">
-      <p>I'm an artist, designer, and amateur musician residing in Israel.</p>
-      <p>I spend my time dabbling in and occupying myself with my creative projects.</p>
-      <div class="spacer"></div>
-      <p>I consider myself an autodidact, constantly striving to learn new things.</p>
-      <p>Between 25'–26' I studied to be a Practical Engineer of Communication Design, and I'm currently looking into taking courses to learn Jewelry.</p>
-      <div class="spacer"></div>
-      <p>Some of my pursuits include art, music, writing, reading, video editing and archiving.</p>
     </div>
-
-  </main>
-
-  <!-- Mobile scroll-fade indicator -->
-  <div class="scroll-fade"></div>
-
-  <!-- Bottom bar -->
-  <div class="bottom-bar">
-    <div class="bottom-left">
-      <svg class="music-icon" viewBox="0 0 14 14" fill="none" xmlns="http://www.w3.org/2000/svg">
-        <path d="M5 10.5V3.5L11 2.5V9.5M5 10.5C5 11.3284 4.32843 12 3.5 12C2.67157 12 2 11.3284 2 10.5C2 9.67157 2.67157 9 3.5 9C4.32843 9 5 9.67157 5 10.5ZM11 9.5C11 10.3284 10.3284 11 9.5 11C8.67157 11 8 10.3284 8 9.5C8 8.67157 8.67157 8 9.5 8C10.3284 8 11 8.67157 11 9.5Z" stroke="#99bb42" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-      </svg>
-      <span class="now-playing" id="now-playing-text">—</span>
-    </div>
-    <div class="bottom-right">
-      <a href="https://github.com/koviyk/kov.fyi" class="version-label" target="_blank" rel="noopener noreferrer">v2.1.2</a>
-      <span class="date-label" id="current-date"></span>
-    </div>
-  </div>
-
-  <script src="/script.js"></script>
-</body>
+  </body>
 </html>
